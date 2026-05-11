@@ -1,0 +1,2245 @@
+{
+  "generatedAt": "2026-05-11T08:09:39.804Z",
+  "apiCalls": 61,
+  "config": {
+    "apiBase": "https://public-api.birdeye.so",
+    "chain": "solana",
+    "limit": 20,
+    "securityChecks": 50,
+    "minApiCalls": 50,
+    "trendingPages": 3,
+    "requestDelayMs": 1100,
+    "minScore": 60,
+    "minLiquidity": 10000,
+    "minVolume24h": 5000,
+    "maxTop10HolderPercent": 70,
+    "mode": "both",
+    "output": "table",
+    "artifactDir": "artifacts/sprint4-real-browser",
+    "mock": false,
+    "memePlatformEnabled": true,
+    "once": false,
+    "apiKeyPresent": true,
+    "browserFetch": true
+  },
+  "ranked": [
+    {
+      "address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "symbol": "TROLL",
+      "name": "TROLL",
+      "liquidity": 4860702.648448293,
+      "volume24h": 19521581.303213432,
+      "priceChange24h": 27.27265852987248,
+      "rank": 19,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "3KHMZhpthXuiCcgfTv7vVu9PpEz64KAEURFwi6Lopump",
+      "symbol": "Goblin",
+      "name": "GoblinCoin",
+      "liquidity": 1249719.3316369406,
+      "volume24h": 15498807.0521276,
+      "priceChange24h": 151.46809427389977,
+      "rank": 3,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "name": "USELESS COIN",
+      "liquidity": 3138937.1287820865,
+      "volume24h": 5692749.598148711,
+      "priceChange24h": 12.222740443322074,
+      "rank": 8,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+      "symbol": "ALCH",
+      "name": "Alchemist AI",
+      "liquidity": 4247700.807552072,
+      "volume24h": 4077250.654640538,
+      "priceChange24h": 18.621968451646723,
+      "rank": 1,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+      "symbol": "jellyjelly",
+      "name": "jelly-my-jelly",
+      "liquidity": 4878727.829109124,
+      "volume24h": 3206071.1690434376,
+      "priceChange24h": 10.10332403959768,
+      "rank": 6,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "symbol": "CARDS",
+      "name": "Collector Crypt",
+      "liquidity": 3424770.6078484124,
+      "volume24h": 2981392.87897693,
+      "priceChange24h": 12.92184338761737,
+      "rank": 13,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "4UeLCRqARmfb6e6KQijtiktqqXUxbfk6jZng7DhuBAGS",
+      "symbol": "ASTEROID",
+      "name": "Asteroid The Space Shiba Inu",
+      "liquidity": 1446379.8051391977,
+      "volume24h": 2495335.9854294253,
+      "priceChange24h": 79.80232962980187,
+      "rank": 4,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+      "symbol": "WOJAK",
+      "name": "Wojak ",
+      "liquidity": 899292.5458999465,
+      "volume24h": 2451012.0895034685,
+      "priceChange24h": 48.651474236808916,
+      "rank": 7,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "GvV7sFu6FHJsSVXfpG7xqFnWar3c7YkcC74rqe7Bpump",
+      "symbol": "RAGEGUY",
+      "name": "Rage Guy",
+      "liquidity": 189262.87317417248,
+      "volume24h": 1659991.628339481,
+      "priceChange24h": 1686.5477191981697,
+      "rank": 10,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "HHRZbH2cX7YoY55BdmBnVNc4aWHsDywmdWY97kKM7QZE",
+      "symbol": "XMoney",
+      "name": "X Money Official",
+      "liquidity": 77693.96080034955,
+      "volume24h": 1544127.4335584901,
+      "priceChange24h": 585.4129940800793,
+      "rank": 20,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "PAYmo6moDF3Ro3X6bU2jwe2UdBnBhv8YjLgL1j4DxGu",
+      "symbol": "PAYAI",
+      "name": "PayAI",
+      "liquidity": 1113468.0197989475,
+      "volume24h": 1148389.2248300696,
+      "priceChange24h": 67.8210075422268,
+      "rank": 5,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
+      "symbol": "67",
+      "name": "The Official 67 Coin",
+      "liquidity": 741639.2445987837,
+      "volume24h": 935248.7331027985,
+      "priceChange24h": 76.67934612519898,
+      "rank": 2,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "7hZmPPkBDYbFpvzQW54sX3DQHQjEVsVcCFRWsvCdbonk",
+      "symbol": "Bucky",
+      "name": "Bucky",
+      "liquidity": 89568.7155914181,
+      "volume24h": 708129.4656581954,
+      "priceChange24h": 576.3204946305716,
+      "rank": 18,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "name": "パンチ",
+      "liquidity": 520529.1051739787,
+      "volume24h": 436544.2351980094,
+      "priceChange24h": 23.329277437588434,
+      "rank": 14,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump",
+      "symbol": "UFD",
+      "name": "Unicorn Fart Dust",
+      "liquidity": 1329423.6420653807,
+      "volume24h": 392076.90488686983,
+      "priceChange24h": 10.846041952752724,
+      "rank": 15,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "C29ebrgYjYoJPMGPnPSGY1q3mMGk4iDSqnQeQQA7moon",
+      "symbol": "NOBODY",
+      "name": "Nobody Sausage",
+      "liquidity": 900040.11369621,
+      "volume24h": 291130.95454981376,
+      "priceChange24h": 34.14678031031298,
+      "rank": 11,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump",
+      "symbol": "dreams",
+      "name": "Daydreams",
+      "liquidity": 521799.99813894375,
+      "volume24h": 129553.5898959021,
+      "priceChange24h": 36.483193790440275,
+      "rank": 9,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+      "symbol": "BOME",
+      "name": "BOOK OF MEME",
+      "liquidity": 12238321.557951165,
+      "volume24h": 1548956.6352907396,
+      "priceChange24h": 4.350741587705868,
+      "rank": 25,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump",
+      "symbol": "WhiteWhale",
+      "name": "The White Whale",
+      "liquidity": 507941.12832269777,
+      "volume24h": 459820.6247908131,
+      "priceChange24h": 2.3726543007762984,
+      "rank": 26,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "Gc5hxBYZjxWNpt3B8XYbp4YoGCHSMfrJK7ex4GUTpump",
+      "symbol": "Lenny",
+      "name": "Lenny",
+      "liquidity": 59588.60774464549,
+      "volume24h": 274200.08974152943,
+      "priceChange24h": 195.99223174056834,
+      "rank": 23,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "AGdGTQa8iRnSx4fQJehWo4Xwbh1bzTazs55R6Jwupump",
+      "symbol": "114514",
+      "name": "114514",
+      "liquidity": 222175.8096542662,
+      "volume24h": 204199.73493079736,
+      "priceChange24h": 48.27378435753686,
+      "rank": 29,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "7BC22ppHGeCdhpxNVyJMxV51y1qzkAcEd8YXtzX8pump",
+      "symbol": "POSITIONS",
+      "name": "$positions",
+      "liquidity": 58648.42805426628,
+      "volume24h": 178841.9418550579,
+      "priceChange24h": 140.37134671621752,
+      "rank": 27,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "6ogzHhzdrQr9Pgv6hZ2MNze7UrzBMAFyBBWUYp1Fhitx",
+      "symbol": "RETARDIO",
+      "name": "RETARDIO",
+      "liquidity": 537429.7808024213,
+      "volume24h": 126939.47794966449,
+      "priceChange24h": 19.12708585528818,
+      "rank": 28,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "2YDok6E8Pr6yTp6RVkftgJa6j9eToabCPAsbaEukSpM2",
+      "symbol": "Block",
+      "name": "Lp NEt MAGICBLOC_COIN",
+      "liquidity": 45801.7352878573,
+      "volume24h": 3109965.02061797,
+      "priceChange24h": 576.4327850340983,
+      "rank": 16,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 78,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "9tccQUrf6jU5LYxEFHaxF4WHByjvmgVtfeCMa1ubpump",
+      "symbol": "FSC",
+      "name": "Floating Space Cat",
+      "liquidity": 28110.01577712277,
+      "volume24h": 133583.33485592343,
+      "priceChange24h": 6645.735855275683,
+      "rank": 21,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 73,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "8A8C2iemaiye11H5MCZsE1PtcyTMcJ2LbD2DC2rhrMVX",
+      "symbol": "MEMES",
+      "name": "Memes",
+      "liquidity": 28449.762848797982,
+      "volume24h": 112174.72210902123,
+      "priceChange24h": 7039.490109670024,
+      "rank": 22,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 73,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "GEr3mpSoqQiQsxYKUH8GZqyMConyJSNz3uVRL9bmpump",
+      "symbol": "$ASTR",
+      "name": "Asteroid",
+      "liquidity": 32879.369144788965,
+      "volume24h": 14581.321700233686,
+      "priceChange24h": 31.058315529664277,
+      "rank": 17,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 70,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    }
+  ],
+  "scored": [
+    {
+      "address": "Az2xbav1HQbsrB2nNUhdjRF9NX13niVEA2BTfYnCpump",
+      "symbol": "BABYTROLL",
+      "name": "Baby Troll",
+      "liquidity": 9534.24308362148,
+      "volume24h": 0,
+      "priceChange24h": 9.28527755722835,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "Ebb8x6sKXJEUfgpEBCJqMdoRzEarjutXC2zozntpump",
+      "symbol": "HB",
+      "name": "Heart Byte",
+      "liquidity": 2664.1877429117226,
+      "volume24h": 0,
+      "priceChange24h": 0.05041134873710072,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "3okmsnQaTr4NusnNipCBn7w9Qag9iuJbgoRu18yzpump",
+      "symbol": "KAMA",
+      "name": "Kamakazi Dolphin",
+      "liquidity": 2687.6363571686456,
+      "volume24h": 0,
+      "priceChange24h": 0.041262453736142894,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "38tZwSrPMxYxKEaBtZQyF4Avz5CgEcMF5d5QPpfHpump",
+      "symbol": "Basedney",
+      "name": "Based Sydney Sweeney",
+      "liquidity": 6963.642924551446,
+      "volume24h": 0,
+      "priceChange24h": -2.8090018936710885,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "2Smqp71oZuH4XSVQf2yT8PHvQQYKPduMuzMVAQp7pump",
+      "symbol": "MG",
+      "name": "MGM",
+      "liquidity": 2715.475426287038,
+      "volume24h": 0,
+      "priceChange24h": -87.93483926014055,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "pzKSK5qdLoJBxRKwMcmTz5HosdT2AyYxYjgZMRdpump",
+      "symbol": "ProTheDoge",
+      "name": "ProTheDoge",
+      "liquidity": 3634.045967169514,
+      "volume24h": 0,
+      "priceChange24h": -28.00127492532151,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "9Fvz6DyecSNC2EYYoSEtxKPbmHUFgXTVN1yLoKqEpump",
+      "symbol": "LOBSTER",
+      "name": "Lobstercoin",
+      "liquidity": 3691.316771408178,
+      "volume24h": 0,
+      "priceChange24h": -53.59942571193078,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "C2tesit48y5Ckkkga9CtoLxmuVm3bWKa6aAoojRZpump",
+      "symbol": "LOBSTER",
+      "name": "DURR BUNDLE DURR BAIT DURRRRRRR",
+      "liquidity": 3155.356552373068,
+      "volume24h": 0,
+      "priceChange24h": 0.051778077741939495,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "9RtH2y1NVu2jd52wQD6mHrzTyDJSq4pqtppvyLfjpump",
+      "symbol": "LOBSTER",
+      "name": "Lobstercoin",
+      "liquidity": 3021.9148225237586,
+      "volume24h": 0,
+      "priceChange24h": 0,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "8RGcGFCkFD23GAruQgfrQMSHocBArwoN3mDRj68upump",
+      "symbol": "LOBSTER",
+      "name": "Lobstercoin",
+      "liquidity": 4699.608364614591,
+      "volume24h": 0,
+      "priceChange24h": 0,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "5KDofG8zxzSAVHxu5bpwKN9T6WvfgRrHKLWTWRjhrM7E",
+      "symbol": "LOBSTER",
+      "name": "LobsterCoin",
+      "liquidity": 63506.03097454374,
+      "volume24h": 0,
+      "priceChange24h": 9.556838246690473,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 65,
+      "reasons": [
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "Gt5zvTD3fDW3FpUPdzadv1fZrLbcQzuPZYZ9f4Yspump",
+      "symbol": "ALIENMOON",
+      "name": "ALIENMOON",
+      "liquidity": 10.984335822259004,
+      "volume24h": 0,
+      "priceChange24h": -12.097136305351938,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "GgU22SMzPtVCuU8bLCvAMXPg7Ym441k1FpeYvVVCDkbP",
+      "symbol": "LOBSTER",
+      "name": "LobsterCoin",
+      "liquidity": 6768.891330641022,
+      "volume24h": 0,
+      "priceChange24h": 173.1388472070465,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "13m2aotEP1vmoYbQdjf23QpUBug8LZ5qsktmSxBEpump",
+      "symbol": "WhiteTroll",
+      "name": "The White Troll",
+      "liquidity": 7633.91319971701,
+      "volume24h": 0,
+      "priceChange24h": -71.63608924057961,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "BjiTiQPpcdhTbKXEjwbZhXdrzSRvC5VwtResZnDKpump",
+      "symbol": "BST",
+      "name": "BEAST",
+      "liquidity": 23.651175836166626,
+      "volume24h": 0,
+      "priceChange24h": 2.003480596537969,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "6cZpVAPTG5xcnsSMVKkcj2LGU9E5VAEeowBNQ6L18zkK",
+      "symbol": "CONSENSUS-1",
+      "name": "Consensus-1",
+      "liquidity": 1280.4190752733607,
+      "volume24h": 0,
+      "priceChange24h": 0,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "BMhJxL2wtznaNiXmwqJrwV8naa2SbSZSEZ2WaAF6JetM",
+      "symbol": "LOBSTER",
+      "name": "LobsterCoin",
+      "liquidity": 19611.6014106942,
+      "volume24h": 0,
+      "priceChange24h": 67.37589015073155,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 58,
+      "reasons": [
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "6rAfxEZTcLwakLPQsyRwR5BX9gwse9ZgiB79eK6fvKti",
+      "symbol": "LOBSTER",
+      "name": "og isnt on agent",
+      "liquidity": 0.32243394587504026,
+      "volume24h": 0,
+      "priceChange24h": 0,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "EVNGrYkJQaRfDp3je1UPMunU8s4qZGSTwEfK8jconCd8",
+      "symbol": "LOBSTER",
+      "name": "og isnt on agent",
+      "liquidity": 0.32243394587504026,
+      "volume24h": 0,
+      "priceChange24h": 0,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "s51JwcvvU3uuNHNMmSZ1rCDEEzHQchtqhWUzejNy2q4",
+      "symbol": "LOBSTER",
+      "name": "og isnt on agent",
+      "liquidity": 0.322413180076435,
+      "volume24h": 0,
+      "priceChange24h": 0,
+      "rank": 0,
+      "source": "new",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+      "symbol": "ALCH",
+      "name": "Alchemist AI",
+      "liquidity": 4247700.807552072,
+      "volume24h": 4077250.654640538,
+      "priceChange24h": 18.621968451646723,
+      "rank": 1,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump",
+      "symbol": "67",
+      "name": "The Official 67 Coin",
+      "liquidity": 741639.2445987837,
+      "volume24h": 935248.7331027985,
+      "priceChange24h": 76.67934612519898,
+      "rank": 2,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "3KHMZhpthXuiCcgfTv7vVu9PpEz64KAEURFwi6Lopump",
+      "symbol": "Goblin",
+      "name": "GoblinCoin",
+      "liquidity": 1249719.3316369406,
+      "volume24h": 15498807.0521276,
+      "priceChange24h": 151.46809427389977,
+      "rank": 3,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "4UeLCRqARmfb6e6KQijtiktqqXUxbfk6jZng7DhuBAGS",
+      "symbol": "ASTEROID",
+      "name": "Asteroid The Space Shiba Inu",
+      "liquidity": 1446379.8051391977,
+      "volume24h": 2495335.9854294253,
+      "priceChange24h": 79.80232962980187,
+      "rank": 4,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "PAYmo6moDF3Ro3X6bU2jwe2UdBnBhv8YjLgL1j4DxGu",
+      "symbol": "PAYAI",
+      "name": "PayAI",
+      "liquidity": 1113468.0197989475,
+      "volume24h": 1148389.2248300696,
+      "priceChange24h": 67.8210075422268,
+      "rank": 5,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+      "symbol": "jellyjelly",
+      "name": "jelly-my-jelly",
+      "liquidity": 4878727.829109124,
+      "volume24h": 3206071.1690434376,
+      "priceChange24h": 10.10332403959768,
+      "rank": 6,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+      "symbol": "WOJAK",
+      "name": "Wojak ",
+      "liquidity": 899292.5458999465,
+      "volume24h": 2451012.0895034685,
+      "priceChange24h": 48.651474236808916,
+      "rank": 7,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "symbol": "USELESS",
+      "name": "USELESS COIN",
+      "liquidity": 3138937.1287820865,
+      "volume24h": 5692749.598148711,
+      "priceChange24h": 12.222740443322074,
+      "rank": 8,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump",
+      "symbol": "dreams",
+      "name": "Daydreams",
+      "liquidity": 521799.99813894375,
+      "volume24h": 129553.5898959021,
+      "priceChange24h": 36.483193790440275,
+      "rank": 9,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "GvV7sFu6FHJsSVXfpG7xqFnWar3c7YkcC74rqe7Bpump",
+      "symbol": "RAGEGUY",
+      "name": "Rage Guy",
+      "liquidity": 189262.87317417248,
+      "volume24h": 1659991.628339481,
+      "priceChange24h": 1686.5477191981697,
+      "rank": 10,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "C29ebrgYjYoJPMGPnPSGY1q3mMGk4iDSqnQeQQA7moon",
+      "symbol": "NOBODY",
+      "name": "Nobody Sausage",
+      "liquidity": 900040.11369621,
+      "volume24h": 291130.95454981376,
+      "priceChange24h": 34.14678031031298,
+      "rank": 11,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "HFBKS1SGepwUcKHTNwpuHHyw6X3bFbAuzS8Wry9apump",
+      "symbol": "4CHAN",
+      "name": "4Chan",
+      "liquidity": 5891.032280941736,
+      "volume24h": 2202.32400404512,
+      "priceChange24h": 56.40136023981995,
+      "rank": 12,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 55,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+      "symbol": "CARDS",
+      "name": "Collector Crypt",
+      "liquidity": 3424770.6078484124,
+      "volume24h": 2981392.87897693,
+      "priceChange24h": 12.92184338761737,
+      "rank": 13,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "symbol": "Punch",
+      "name": "パンチ",
+      "liquidity": 520529.1051739787,
+      "volume24h": 436544.2351980094,
+      "priceChange24h": 23.329277437588434,
+      "rank": 14,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump",
+      "symbol": "UFD",
+      "name": "Unicorn Fart Dust",
+      "liquidity": 1329423.6420653807,
+      "volume24h": 392076.90488686983,
+      "priceChange24h": 10.846041952752724,
+      "rank": 15,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "2YDok6E8Pr6yTp6RVkftgJa6j9eToabCPAsbaEukSpM2",
+      "symbol": "Block",
+      "name": "Lp NEt MAGICBLOC_COIN",
+      "liquidity": 45801.7352878573,
+      "volume24h": 3109965.02061797,
+      "priceChange24h": 576.4327850340983,
+      "rank": 16,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 78,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "GEr3mpSoqQiQsxYKUH8GZqyMConyJSNz3uVRL9bmpump",
+      "symbol": "$ASTR",
+      "name": "Asteroid",
+      "liquidity": 32879.369144788965,
+      "volume24h": 14581.321700233686,
+      "priceChange24h": 31.058315529664277,
+      "rank": 17,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 70,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "7hZmPPkBDYbFpvzQW54sX3DQHQjEVsVcCFRWsvCdbonk",
+      "symbol": "Bucky",
+      "name": "Bucky",
+      "liquidity": 89568.7155914181,
+      "volume24h": 708129.4656581954,
+      "priceChange24h": 576.3204946305716,
+      "rank": 18,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+      "symbol": "TROLL",
+      "name": "TROLL",
+      "liquidity": 4860702.648448293,
+      "volume24h": 19521581.303213432,
+      "priceChange24h": 27.27265852987248,
+      "rank": 19,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "HHRZbH2cX7YoY55BdmBnVNc4aWHsDywmdWY97kKM7QZE",
+      "symbol": "XMoney",
+      "name": "X Money Official",
+      "liquidity": 77693.96080034955,
+      "volume24h": 1544127.4335584901,
+      "priceChange24h": 585.4129940800793,
+      "rank": 20,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 85,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "9tccQUrf6jU5LYxEFHaxF4WHByjvmgVtfeCMa1ubpump",
+      "symbol": "FSC",
+      "name": "Floating Space Cat",
+      "liquidity": 28110.01577712277,
+      "volume24h": 133583.33485592343,
+      "priceChange24h": 6645.735855275683,
+      "rank": 21,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 73,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "8A8C2iemaiye11H5MCZsE1PtcyTMcJ2LbD2DC2rhrMVX",
+      "symbol": "MEMES",
+      "name": "Memes",
+      "liquidity": 28449.762848797982,
+      "volume24h": 112174.72210902123,
+      "priceChange24h": 7039.490109670024,
+      "rank": 22,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 73,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "Gc5hxBYZjxWNpt3B8XYbp4YoGCHSMfrJK7ex4GUTpump",
+      "symbol": "Lenny",
+      "name": "Lenny",
+      "liquidity": 59588.60774464549,
+      "volume24h": 274200.08974152943,
+      "priceChange24h": 195.99223174056834,
+      "rank": 23,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "4CJiyMRSyHURUMyupcyYfW3wzoiMPNS8aJYngZ799SZx",
+      "symbol": "UFO",
+      "name": "UFO",
+      "liquidity": 7498.118116319383,
+      "volume24h": 32102.509114696615,
+      "priceChange24h": 32.93209980467872,
+      "rank": 24,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 57,
+      "reasons": [
+        "low liquidity",
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+      "symbol": "BOME",
+      "name": "BOOK OF MEME",
+      "liquidity": 12238321.557951165,
+      "volume24h": 1548956.6352907396,
+      "priceChange24h": 4.350741587705868,
+      "rank": 25,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump",
+      "symbol": "WhiteWhale",
+      "name": "The White Whale",
+      "liquidity": 507941.12832269777,
+      "volume24h": 459820.6247908131,
+      "priceChange24h": 2.3726543007762984,
+      "rank": 26,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "7BC22ppHGeCdhpxNVyJMxV51y1qzkAcEd8YXtzX8pump",
+      "symbol": "POSITIONS",
+      "name": "$positions",
+      "liquidity": 58648.42805426628,
+      "volume24h": 178841.9418550579,
+      "priceChange24h": 140.37134671621752,
+      "rank": 27,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "6ogzHhzdrQr9Pgv6hZ2MNze7UrzBMAFyBBWUYp1Fhitx",
+      "symbol": "RETARDIO",
+      "name": "RETARDIO",
+      "liquidity": 537429.7808024213,
+      "volume24h": 126939.47794966449,
+      "priceChange24h": 19.12708585528818,
+      "rank": 28,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "AGdGTQa8iRnSx4fQJehWo4Xwbh1bzTazs55R6Jwupump",
+      "symbol": "114514",
+      "name": "114514",
+      "liquidity": 222175.8096542662,
+      "volume24h": 204199.73493079736,
+      "priceChange24h": 48.27378435753686,
+      "rank": 29,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 80,
+      "reasons": [
+        "top10 holder data unavailable"
+      ]
+    },
+    {
+      "address": "2ruRLcQ5xBUaQtSVvx3KAUBaogCnDKsAW8zwzF48hFif",
+      "symbol": "WOJAK",
+      "name": "WOJAK of Solana",
+      "liquidity": 6029.781703152308,
+      "volume24h": 3520.179089604566,
+      "priceChange24h": 19.76179198982215,
+      "rank": 30,
+      "source": "trending",
+      "top10HolderPercent": null,
+      "flags": {
+        "mutableMetadata": false,
+        "freezeable": false,
+        "mintable": false
+      },
+      "score": 50,
+      "reasons": [
+        "low liquidity",
+        "low 24h volume",
+        "top10 holder data unavailable"
+      ]
+    }
+  ],
+  "callLog": [
+    {
+      "timestamp": "2026-05-11T08:01:04.342Z",
+      "endpoint": "/defi/v2/tokens/new_listing",
+      "query": {
+        "limit": "20",
+        "meme_platform_enabled": "true"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:01:05.444Z",
+      "endpoint": "/defi/token_trending",
+      "query": {
+        "sort_by": "rank",
+        "sort_type": "asc",
+        "offset": "0",
+        "limit": "20"
+      },
+      "status": 429,
+      "ok": false,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:10.661Z",
+      "endpoint": "/defi/token_trending",
+      "query": {
+        "sort_by": "rank",
+        "sort_type": "asc",
+        "offset": "0",
+        "limit": "20"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:11.761Z",
+      "endpoint": "/defi/token_trending",
+      "query": {
+        "sort_by": "rank",
+        "sort_type": "asc",
+        "offset": "20",
+        "limit": "20"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:12.864Z",
+      "endpoint": "/defi/token_security",
+      "query": {
+        "address": "So11111111111111111111111111111111111111112"
+      },
+      "status": 401,
+      "ok": false,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:13.027Z",
+      "endpoint": "/defi/token_security",
+      "query": {
+        "permissionProbe": "failed"
+      },
+      "status": 401,
+      "ok": false,
+      "browser": true,
+      "note": "Current BDS package does not permit token_security; using /defi/price fallback."
+    },
+    {
+      "timestamp": "2026-05-11T08:02:13.964Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "Az2xbav1HQbsrB2nNUhdjRF9NX13niVEA2BTfYnCpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:15.061Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "Ebb8x6sKXJEUfgpEBCJqMdoRzEarjutXC2zozntpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:16.165Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "3okmsnQaTr4NusnNipCBn7w9Qag9iuJbgoRu18yzpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:17.281Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "38tZwSrPMxYxKEaBtZQyF4Avz5CgEcMF5d5QPpfHpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:18.377Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "2Smqp71oZuH4XSVQf2yT8PHvQQYKPduMuzMVAQp7pump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:19.463Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "pzKSK5qdLoJBxRKwMcmTz5HosdT2AyYxYjgZMRdpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:20.577Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "9Fvz6DyecSNC2EYYoSEtxKPbmHUFgXTVN1yLoKqEpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:21.664Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "C2tesit48y5Ckkkga9CtoLxmuVm3bWKa6aAoojRZpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:22.768Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "9RtH2y1NVu2jd52wQD6mHrzTyDJSq4pqtppvyLfjpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:23.863Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "8RGcGFCkFD23GAruQgfrQMSHocBArwoN3mDRj68upump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:24.962Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "5KDofG8zxzSAVHxu5bpwKN9T6WvfgRrHKLWTWRjhrM7E"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:26.064Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "Gt5zvTD3fDW3FpUPdzadv1fZrLbcQzuPZYZ9f4Yspump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:27.164Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "GgU22SMzPtVCuU8bLCvAMXPg7Ym441k1FpeYvVVCDkbP"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:28.261Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "13m2aotEP1vmoYbQdjf23QpUBug8LZ5qsktmSxBEpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:29.375Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "BjiTiQPpcdhTbKXEjwbZhXdrzSRvC5VwtResZnDKpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:02:30.461Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "6cZpVAPTG5xcnsSMVKkcj2LGU9E5VAEeowBNQ6L18zkK"
+      },
+      "status": 429,
+      "ok": false,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:03:35.687Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "6cZpVAPTG5xcnsSMVKkcj2LGU9E5VAEeowBNQ6L18zkK"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:03:36.788Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "BMhJxL2wtznaNiXmwqJrwV8naa2SbSZSEZ2WaAF6JetM"
+      },
+      "status": 429,
+      "ok": false,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:42.039Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "BMhJxL2wtznaNiXmwqJrwV8naa2SbSZSEZ2WaAF6JetM"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:43.146Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "6rAfxEZTcLwakLPQsyRwR5BX9gwse9ZgiB79eK6fvKti"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:44.242Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "EVNGrYkJQaRfDp3je1UPMunU8s4qZGSTwEfK8jconCd8"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:45.352Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "s51JwcvvU3uuNHNMmSZ1rCDEEzHQchtqhWUzejNy2q4"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:46.441Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:47.543Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:48.642Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "3KHMZhpthXuiCcgfTv7vVu9PpEz64KAEURFwi6Lopump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:49.749Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "4UeLCRqARmfb6e6KQijtiktqqXUxbfk6jZng7DhuBAGS"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:50.845Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "PAYmo6moDF3Ro3X6bU2jwe2UdBnBhv8YjLgL1j4DxGu"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:51.945Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:53.054Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:54.150Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:55.253Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:56.352Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "GvV7sFu6FHJsSVXfpG7xqFnWar3c7YkcC74rqe7Bpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:57.442Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "C29ebrgYjYoJPMGPnPSGY1q3mMGk4iDSqnQeQQA7moon"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:58.550Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "HFBKS1SGepwUcKHTNwpuHHyw6X3bFbAuzS8Wry9apump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:04:59.653Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:00.750Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:01.853Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:02.942Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "2YDok6E8Pr6yTp6RVkftgJa6j9eToabCPAsbaEukSpM2"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:04.043Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "GEr3mpSoqQiQsxYKUH8GZqyMConyJSNz3uVRL9bmpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:05.147Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "7hZmPPkBDYbFpvzQW54sX3DQHQjEVsVcCFRWsvCdbonk"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:06.253Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:07.341Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "HHRZbH2cX7YoY55BdmBnVNc4aWHsDywmdWY97kKM7QZE"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:08.448Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "9tccQUrf6jU5LYxEFHaxF4WHByjvmgVtfeCMa1ubpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:09.545Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "8A8C2iemaiye11H5MCZsE1PtcyTMcJ2LbD2DC2rhrMVX"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:10.641Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "Gc5hxBYZjxWNpt3B8XYbp4YoGCHSMfrJK7ex4GUTpump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:11.748Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "4CJiyMRSyHURUMyupcyYfW3wzoiMPNS8aJYngZ799SZx"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:05:12.839Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82"
+      },
+      "status": 429,
+      "ok": false,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:06:18.097Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:06:19.206Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump"
+      },
+      "status": 429,
+      "ok": false,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:07:24.448Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump"
+      },
+      "status": 429,
+      "ok": false,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:08:29.698Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:08:30.814Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "7BC22ppHGeCdhpxNVyJMxV51y1qzkAcEd8YXtzX8pump"
+      },
+      "status": 429,
+      "ok": false,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:09:36.105Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "7BC22ppHGeCdhpxNVyJMxV51y1qzkAcEd8YXtzX8pump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:09:37.219Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "6ogzHhzdrQr9Pgv6hZ2MNze7UrzBMAFyBBWUYp1Fhitx"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:09:38.311Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "AGdGTQa8iRnSx4fQJehWo4Xwbh1bzTazs55R6Jwupump"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    },
+    {
+      "timestamp": "2026-05-11T08:09:39.413Z",
+      "endpoint": "/defi/price",
+      "query": {
+        "address": "2ruRLcQ5xBUaQtSVvx3KAUBaogCnDKsAW8zwzF48hFif"
+      },
+      "status": 200,
+      "ok": true,
+      "browser": true
+    }
+  ]
+}

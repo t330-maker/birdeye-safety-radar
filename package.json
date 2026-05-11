@@ -1,0 +1,30 @@
+{
+  "name": "birdeye-safety-radar",
+  "version": "1.0.0",
+  "description": "Birdeye-powered Solana token radar that scores new and trending tokens for early monitoring.",
+  "type": "module",
+  "bin": {
+    "birdeye-radar": "./bin/birdeye-radar.js"
+  },
+  "scripts": {
+    "start": "node ./bin/birdeye-radar.js",
+    "demo": "node ./bin/birdeye-radar.js --mock --mode both --limit 20 --security-checks 50 --min-api-calls 50 --artifact-dir artifacts/mock-sprint4",
+    "scan:sprint4": "node ./bin/birdeye-radar.js --mode both --limit 20 --security-checks 50 --min-api-calls 50 --artifact-dir artifacts/sprint4-real",
+    "scan:sprint4:browser": "node ./scripts/browser-sprint4-scan.js",
+    "test": "node --test",
+    "validate": "node ./scripts/validate-release.js"
+  },
+  "keywords": [
+    "birdeye",
+    "solana",
+    "token",
+    "radar",
+    "security",
+    "trending"
+  ],
+  "author": "meteop-x",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
